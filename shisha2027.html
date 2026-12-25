@@ -39,13 +39,13 @@ dialog{border:0;padding:0;margin:auto;width:min(92vw,430px);max-height:94svh;col
 </style></head><body>
 <section class="top"><div class="w"><header><h1>ミニシーシャも、<br>福袋に入ってます！</h1><p>カラーは本当にランダム。<br>この写真以外の色もたくさんあります！</p></header>
 <div class="grid" id="grid"></div><p class="tip">気になる色を押すと、大きく見られます。</p></div></section>
-<section class="price"><div class="w"><p class="lead">通常だと</p><span class="num">2,500<small>円</small></span><h2>の、ミニシーシャ。</h2><p><b>これが、9,999円の福袋に入ってます。</b><br>ほかにも12点と、5%OFFクーポンつき。</p><a class="btn" href="https://zakurotokyo.thebase.in/items/170465773">福袋を見る</a></div></section>
+<section class="price"><div class="w"><p class="lead">通常だと</p><span class="num">2,500<small>円</small></span><h2>の、ミニシーシャ。</h2><p><b>これが、9,999円の福袋に入ってます。</b><br>ほかにも12点と、5%OFFクーポンつき。</p><a class="btn back" href="https://zakurotokyo.thebase.in/items/170465773">戻る</a></div></section>
 <section class="wall"><div class="w"><h2>インテリアとしても、<br>とってもおしゃれ</h2><p>ころんとしたガラスのボトルに、色あざやかな陶器と金属の飾り。棚にひとつ置くだけで、そこだけ中東のカフェみたいになります。</p></div>
 <div class="strip" tabindex="0" aria-label="絨毯の前で撮ったシーシャの写真"><img src="ps_a.webp" alt="花もようの絨毯の前の、緑のミニシーシャ" loading="lazy"><img src="ps_c.webp" alt="赤い絨毯の前の、赤いミニシーシャ" loading="lazy"><img src="ps_b.webp" alt="黄色い絨毯の前の、青いミニシーシャ" loading="lazy"></div></section>
 <section class="spec"><div class="w"><div><h2>こんな場所に</h2><ul><li><b>棚や窓辺に</b>高さ約30cm。置きやすいミニサイズです。</li><li><b>トルコランプのとなりに</b>福袋の2つを並べると、もうトルコ。</li><li><b>お店のディスプレイに</b>ひとつで目をひきます。</li></ul></div>
 <div><h2>ミニシーシャのこと</h2><dl><div><dt>高さ</dt><dd>約30cm（組み立て時）</dd></div><div><dt>セット</dt><dd>ガラスボトル、金属のパイプ、ホース、陶器の器、パッキン</dd></div><div><dt>別に必要</dt><dd>シーシャとして使う場合は、フレーバーと炭</dd></div></dl><p class="sm">輸入品のため、サビや汚れがあることがあります。色や形には個体差があります。<br>20歳未満の方の喫煙は、法律で禁止されています。</p></div></div></section>
 <section class="sum"><div class="w"><h2>価格崩壊福袋！</h2><div class="eq"><div><img src="lp_L12.webp" alt="" loading="lazy">トルコ<br>ランプM<b>7,700円</b></div><i>＋</i><div><img src="ls_02.webp" alt="" loading="lazy">ミニ<br>シーシャ<b>2,500円</b></div><i>＋</i><div><img src="ln_10.webp" alt="" loading="lazy">ナザール<br>ボンジュウ<b>2,000円</b></div></div><p class="lead">この3つだけで</p><span class="num">12,200<small>円！</small></span><p class="lead">なのに、13点入って9,999円。</p><div class="bs"><a class="btn" href="lamp2027.html">トルコランプMを見る</a><a class="btn" href="nazar2027.html">ナザールボンジュウを見る</a></div></div></section>
-<section class="go"><div class="w"><div class="t"><h2>何色が来るかは、<br>開けてのお楽しみ。</h2><a class="btn" href="https://zakurotokyo.thebase.in/items/170465773">福袋を見る</a></div><img src="ali_dodge.webp" alt="店長アリ" loading="lazy"></div></section>
+<section class="go"><div class="w"><div class="t"><h2>何色が来るかは、<br>開けてのお楽しみ。</h2><a class="btn back" href="https://zakurotokyo.thebase.in/items/170465773">戻る</a></div><img src="ali_dodge.webp" alt="店長アリ" loading="lazy"></div></section>
 <dialog id="dlg" aria-labelledby="dn"><img id="di" src="ls_01.webp" alt=""><b id="dn"></b><div class="nav"><button id="pv">前の色</button><button id="cl">閉じる</button><button id="nx">次の色</button></div></dialog>
 <script>{
 const $=i=>document.getElementById(i),L=[["01","青とオレンジ","#f6b46a"],["02","赤","#f39a86"],["03","緑","#a9cf9a"],["04","ピンク","#e5a3d6"],["05","黒と青","#9db4ec"],["06","レモン","#efdf6e"],["07","紺とこはく","#efc07a"],["08","グレーと青","#a8bde0"],["09","黄色と赤","#f0ce62"],["10","青と黒","#92bdd9"],["11","黒と銀","#cfc6bb"]];
@@ -53,4 +53,4 @@ const src=l=>'ls_'+l[0]+'.webp';let c=0;const D=$('dlg'),show=i=>{c=(i+L.length)
 L.forEach((l,i)=>{const e=document.createElement('button');e.style.setProperty('--n',i);e.style.setProperty('--c',l[2]);e.innerHTML=`<span class="ar"><img src="${src(l)}" alt=""></span><span class="nm">${l[1]}</span>`;e.onclick=()=>{show(i);D.showModal()};$('grid').append(e)});
 const m=document.createElement('div');m.className='more';m.innerHTML='<span class="ar">ほかの色も<br>いろいろ<br>アリます！</span>';$('grid').append(m);
 $('pv').onclick=()=>show(c-1);$('nx').onclick=()=>show(c+1);$('cl').onclick=()=>D.close();D.onclick=e=>{if(e.target==D)D.close()};
-}</script></body></html>
+}</script><script>document.querySelectorAll('.back').forEach(b=>b.onclick=e=>{if(history.length<2)return;e.preventDefault();const u=b.href;let g=0;addEventListener('pagehide',()=>g=1,{once:true});history.back();setTimeout(()=>{if(!g)location.href=u},1500)});</script></body></html>
